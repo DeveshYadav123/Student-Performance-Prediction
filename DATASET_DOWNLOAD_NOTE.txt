@@ -1,0 +1,1 @@
+The official student-mat.csv is downloaded automatically by main.py from the UCI archive on first run. If your computer has no internet, download it from https://archive.ics.uci.edu/dataset/320/student-performance and save it in this folder as student-mat.csv. The CSV is semicolon-delimited.
